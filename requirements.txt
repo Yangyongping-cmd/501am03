@@ -1,0 +1,33 @@
+# EchoDistill - 基于双向概念蒸馏架构的极速个性化图像生成引擎
+# 核心依赖
+
+# PyTorch 核心
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 扩散模型相关
+diffusers>=0.21.0
+transformers>=4.30.0
+accelerate>=0.20.0
+safetensors>=0.3.0
+
+# LoRA 和高效微调
+peft>=0.4.0
+
+# 图像处理
+Pillow>=9.0.0
+numpy>=1.21.0
+
+# 数据处理
+datasets>=2.10.0
+
+# 优化
+bitsandbytes>=0.39.0  # 可选，用于8-bit优化
+
+# 可视化和日志
+tensorboard>=2.10.0
+wandb>=0.15.0  # 可选，用于实验追踪
+
+# 工具
+tqdm>=4.60.0
+pyyaml>=6.0
